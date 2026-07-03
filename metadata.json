@@ -1,0 +1,6 @@
+{
+  "name": "Women's Safety Awareness",
+  "description": "An elegant, accessible, and empowering platform providing vital safety tips, legal rights awareness, emergency contacts, self-defense basics, and resources for women's safety.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
